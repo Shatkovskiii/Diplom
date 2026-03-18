@@ -1,0 +1,11 @@
+# Folders
+.idea/
+build/
+.gradle/
+
+# Files
+*.iml
+local.properties
+
+# Other
+.DS_Store
